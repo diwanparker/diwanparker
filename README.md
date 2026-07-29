@@ -6,7 +6,7 @@
 
   <!-- TYPING SVG -->
   <a href="https://github.com/DiwanParker">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=🛡️+Cybersecurity+%2B+Blockchain+Security+Researcher;⛓️+Smart+Contract+Auditor+%26+Web3+Developer;🔍+Hunting+Reentrancy%2C+Front-Running+%26+Logic+Flaws;🚀+Bridging+Distributed+Systems+%26+Secure+Infrastructure" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=🛡️+Cybersecurity+%2B+Blockchain+Security+Researcher;⛓️+Fullstack+Developer+%26+Web3+Developer;🔍+Hunting+Reentrancy%2C+Front-Running+%26+Logic+Flaws;🚀+Bridging+Distributed+Systems+%26+Secure+Infrastructure" alt="Typing SVG" />
   </a>
 
   <br /><br />
