@@ -43,7 +43,7 @@
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-I am an undergraduate student at the **Electronic Engineering Polytechnic Institute of Surabaya (EEPIS/PENS)**, driven by a deep passion for **Cybersecurity** and **Blockchain Technology**. My ultimate mission is to excel as a **Web3 Security Engineer**—securing decentralized protocols, identifying mission-critical vulnerabilities before attackers do, and engineering resilient digital infrastructure.
+I'm an Informatics Engineering (D4) undergraduate at the **Electronic Engineering Polytechnic Institute of Surabaya (EEPIS/PENS)**, building across **Full-Stack Software Engineering**, **AI Engineering**, and **Cybersecurity (AppSec & Web3)**. I like shipping practical systems that solve real problems, from automated stock risk monitors and smart city civic platforms to AI-powered reservation workflows and cross-OS utilities.
 
 <div align="center">
   <table>
@@ -51,19 +51,19 @@ I am an undergraduate student at the **Electronic Engineering Polytechnic Instit
       <td width="50%" valign="top">
         <h3>🎯 Current Core Objectives</h3>
         <ul>
-          <li>🔭 <b>Deepening Expertise:</b> Advanced Smart Contract Auditing & EVM Architecture.</li>
-          <li>🌱 <b>Vulnerability Research:</b> Master class analysis of Reentrancy, Oracle Manipulation, Flash Loan Attacks, and Access Control vulnerabilities.</li>
-          <li>👯 <b>Open-Source Synergy:</b> Actively seeking collaborations on Web3 security protocols, CTF challenges, and auditing tools.</li>
-          <li>⚡ <b>Core Philosophy:</b> <i>"To truly secure a system, one must understand how to dismantle it with surgical precision."</i></li>
+          <li>🤖 <b>AI Engineering (Asah 2026):</b> Building an AI-powered table reservation system (menu pairing, occupancy forecasting, and smart slot chatbot) for UMKM Gain Circle Coffee.</li>
+          <li>🛠️ <b>Full-Stack & Automation:</b> Shipping web, mobile, and automation tools with FastAPI, Laravel, Flutter, TypeScript, and n8n.</li>
+          <li>🛡️ <b>Cybersecurity & AppSec:</b> Applying defensive engineering and vulnerability research across web apps, networks, and Web3 systems.</li>
+          <li>🏆 <b>Hackathons & Competitions:</b> Competing in AI, automation, and civic-tech builds (Top 3 GCI World 2026 ML Competition, Sectors Hackathon 2026, ASpire 2026).</li>
         </ul>
       </td>
       <td width="50%" valign="top">
         <h3>⚡ Quick System Credentials</h3>
         <ul>
-          <li>🏫 <b>Institution:</b> EEPIS / PENS (Surabaya, Indonesia)</li>
-          <li>🛡️ <b>Domain Focus:</b> Cybersecurity, Network Defense, Decentralized Systems</li>
-          <li>⛓️ <b>Ecosystems:</b> Ethereum, EVM-compatible Chains, Linux Kernel</li>
-          <li>💬 <b>Ask Me About:</b> Cryptography fundamentals, Wireshark packet inspection, Solidity security patterns, & backend robustness.</li>
+          <li>🏫 <b>Institution:</b> D4 Informatics Engineering, EEPIS / PENS (Surabaya, Indonesia)</li>
+          <li>🎓 <b>Programs & Roles:</b> Asah 2026 Next-Gen AI Engineer, CyberSafe EKRAF, SPARK & MySkill Campus Ambassador</li>
+          <li>💻 <b>Core Stack & OS:</b> Python/FastAPI, Laravel, Flutter, Node.js, PostgreSQL/Supabase, Arch Linux & Windows</li>
+          <li>☕ <b>Off the Keyboard:</b> Specialty coffee enthusiast who enjoys brewing a good cup between commits.</li>
         </ul>
       </td>
     </tr>
@@ -189,4 +189,3 @@ I am an undergraduate student at the **Electronic Engineering Polytechnic Instit
   
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1679a7,100:36bcf7&height=120&section=footer" width="100%" />
 </div>
-
